@@ -1,0 +1,11 @@
+{
+    "domain": "sungrow_cloud_control",
+    "name": "Sungrow Cloud Control",
+    "version": "1.0.0",
+    "iot_class": "cloud_polling",
+    "requirements": ["aiohttp"],
+    "dependencies": ["http"],
+    "codeowners": ["@stefan-tabakov"],
+    "config_flow": true,
+    "documentation": "https://github.com/stefan-tabakov/sungrow-cloud-control"
+}

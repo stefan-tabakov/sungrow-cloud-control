@@ -1,0 +1,52 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Sungrow iSolarCloud API Credentials",
+                "description": "Enter your iSolarCloud developer app credentials. Create an app at https://developer-api.isolarcloud.com/ to obtain these values.",
+                "data": {
+                    "appkey": "App Key",
+                    "secret_key": "Secret Key",
+                    "application_id": "Application ID",
+                    "cloud_id": "Cloud ID",
+                    "region": "Region",
+                    "redirect_uri": "Redirect URI"
+                }
+            },
+            "authorize": {
+                "title": "Authorize with iSolarCloud",
+                "description": "Please complete the authorization in the opened window. This page will update automatically when done."
+            },
+            "select_plant": {
+                "title": "Select Plant",
+                "description": "Choose a plant to add. To add multiple plants, run this integration setup again.",
+                "data": {
+                    "plant_id": "Plant"
+                }
+            },
+            "select_device": {
+                "title": "Select Control Device",
+                "description": "Choose the device used to send control commands to this plant. The recommended device is pre-selected.",
+                "data": {
+                    "device_uuid": "Control Device"
+                }
+            }
+        },
+        "error": {
+            "invalid_auth": "Invalid authentication. Please check your credentials.",
+            "cannot_connect": "Failed to connect to iSolarCloud API.",
+            "unknown": "An unexpected error occurred."
+        },
+        "abort": {
+            "already_configured": "This plant is already configured.",
+            "invalid_token": "Invalid token received from iSolarCloud.",
+            "authorize_url_timeout": "Timeout generating authorize URL.",
+            "missing_configuration": "Missing configuration. Please check the documentation.",
+            "no_url_available": "No URL available. Could not determine the authorization URL.",
+            "no_code": "No authorization code received from iSolarCloud.",
+            "no_plants": "No plants found in this iSolarCloud account.",
+            "all_plants_configured": "All plants from this account are already configured.",
+            "no_devices": "No devices found for this plant."
+        }
+    }
+}
